@@ -21,8 +21,8 @@ jib {
     }
     to {
         //dockerhub
-        //image = "chanchhaya/rtr-eureka-server"
-        image = "ghcr.io/it-chhaya/rtr-config-server"
+        //image = "khinsokha05/rtr-eureka-server"
+        image = "ghcr.io/khinsokha05/rtr-config-server"
         tags = [project.version] as List<String>
 
         // For private registry authentication
