@@ -29,7 +29,7 @@ spring:
           backend: secret
           profile-separator: /
         git:
-          uri: https://github.com/it-chhaya/rtr-config-files.git
+          uri: https://github.com/khinsokha05/rtr-config-files.git
           default-label: main
           search-paths: '/services/**'
           clone-on-start: true
