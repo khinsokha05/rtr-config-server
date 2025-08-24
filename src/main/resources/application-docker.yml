@@ -1,0 +1,24 @@
+spring:
+  config:
+    activate:
+      on-profile: docker
+  cloud:
+    config:
+      server:
+        vault:
+          host: vault-ac.istad.co
+          port: 443
+          scheme: https
+          authentication: approle
+          app-role:
+            role-id: 3fadb34c-08c2-5e8f-1c20-15b017498bfb
+            secret-id: 7cda4858-81ea-0bbb-2550-9db2ecf56d8a
+          kv-version: 2
+          backend: secret
+          profile-separator: /
+  rabbitmq:
+    host: rtr-rabbitmq
+eureka:
+  client:
+    service-url:
+      defaultZone: http://rtr-eureka-server:8761/eureka/
